@@ -1,0 +1,18 @@
+{
+  "agent_name": "CodeReview AI",
+  "agent_id": "69936359777b6c1c03678ecc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "overall_score": "number - Quality score 1-10",
+    "summary": "string - Brief overview",
+    "total_issues": "number - Total issues count",
+    "critical_issues": "number - Critical issues count",
+    "warning_issues": "number - Warning issues count",
+    "info_issues": "number - Info issues count",
+    "issues": "array of {severity, category, file, line, title, description, suggestion, code_snippet}",
+    "strengths": "array of strings",
+    "recommendations": "array of strings"
+  }
+}

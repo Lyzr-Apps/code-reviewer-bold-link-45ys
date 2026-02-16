@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "code_review_agent": {
+      "agent_id": "69936359777b6c1c03678ecc",
+      "name": "CodeReview AI",
+      "type": "json"
+    }
+  }
+}
